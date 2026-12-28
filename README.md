@@ -1,9 +1,8 @@
 <img width="1517" height="878" alt="1000011419" src="https://github.com/user-attachments/assets/3cf790c4-e418-4e97-93d4-fb3061714841" />
 
-
-
 <div align="center">
-
+  
+　
 <sub>![](https://komarev.com/ghpvc/?username=FAITHFUL-H3ART&label=snowflakes+&color=77BAFF&style=plastic)</sub>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fredoka&weight=600&size=25&duration=2000&pause=2000&color=FF99B9&center=true&width=435&lines=Wanna+come+with+me+%3F+;Somewhere+fun+%2C+obviously+!+;And+you+always+come+along+!+;AWWW+%2C+YOU+ADMITTED+IT+!+)](https://git.io/typing-svg)
