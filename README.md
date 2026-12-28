@@ -4,12 +4,7 @@
 
 <sub>![](https://komarev.com/ghpvc/?username=FAITHFUL-H3ART&label=snowflakes+&color=77BAFF&style=plastic)</sub>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fredoka&weight=600&letterSpacing=Center&duration=4000&pause=1600&color=FFF69B&center=true&width=445&height=40&lines=Bobette+Carolynne+.;%22+Happy+Holidays+!+%22;%22+Packaged+with+care+!+%22;%22+I+feel+so+festive+!+%22;%22+Aha+!+Got+it+.+%22;%22+We'll+make+the+Perfect+Christmas+!+%22)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fredoka&weight=600&size=30&duration=2000&pause=2000&color=FF99B9&center=true&width=435&lines=Wanna+come+with+me+%3F+;Somewhere+fun+%2C+obviously+!+;And+you+always+come+along+!+;AWWW+%2C+YOU+ADMITTED+IT+!+)](https://git.io/typing-svg)
 
-୨୧
-  
-︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶︶
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fredoka&weight=600&size=30&duration=2000&pause=3000&color=77BAFF&center=true&width=435&lines=Where+to+%3F+;You+always+say+that+.+;Well+%2C+I+like+being+around+you+.+;I+guess+I+don't+mind+having+you+around+%2C%2C+)](https://git.io/typing-svg)
 
-꒰ Ａｂｏｕｔ ｍｅ ! 
-
-— Hello ! My name is Sofia / Pia , my pronouns is she / her . Aroace ! I'm from the Philippines and my Birthday is June 13 . My hobbies is drawing , singing , dancing ( sometimes ) and editing ! I don't really know some fun facts about me :/ . 
