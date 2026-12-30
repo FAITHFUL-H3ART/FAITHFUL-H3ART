@@ -1,3 +1,5 @@
+<div align="center">
+
 ︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵︵
 
 <img width="1517" height="878" alt="1000011421" src="https://github.com/user-attachments/assets/81b399ba-a050-44f8-9a20-4539934b8d49" />
