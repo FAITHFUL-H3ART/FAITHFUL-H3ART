@@ -4,7 +4,8 @@
 
 <img width="1517" height="878" alt="1000011421" src="https://github.com/user-attachments/assets/81b399ba-a050-44f8-9a20-4539934b8d49" />
 　
-<img width="2048" height="2048" alt="1000011582" src="https://github.com/user-attachments/assets/de003298-9824-451a-8280-349165b3cfe3" />
+<img width="2048" height="2048" alt="1000011583" src="https://github.com/user-attachments/assets/de7bebe9-a72b-484f-829a-0405458a08b7" />
+
 
 <div align="center">
   
